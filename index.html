@@ -1,0 +1,1583 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rajnish Jha — Data Engineer</title>
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Rajnish Jha — Data Engineer specializing in cloud-native pipelines, Azure Databricks, PySpark, and actionable analytics."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Rajnish Jha — Data Engineer" />
+    <meta
+      property="og:description"
+      content="Architecting high-throughput data ecosystems that convert raw complexity into strategic clarity."
+    />
+    <meta property="og:image" content="./assets/image/display-pic.jpg" />
+    <meta property="og:url" content="https://jha-rajnish.github.io" />
+    <meta property="og:type" content="website" />
+
+    <!-- Favicons -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="any"
+      href="./assets/icon/favicon.svg"
+    />
+    <link rel="apple-touch-icon" href="./assets/icon/favicon.png" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-M5S46396');
+    </script>
+
+    <!-- Google Analytics -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-8JK0FN2KGV"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-8JK0FN2KGV');
+    </script>
+
+    <!-- Restore saved theme (avoids FOUC) -->
+    <script>
+      (function () {
+        var t = sessionStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
+  </head>
+
+  <body>
+    <!-- GTM noscript fallback -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-M5S46396"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+
+    <!-- Ambient background -->
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+
+    <!-- ════════════════════════════
+         NAVIGATION
+    ═════════════════════════════ -->
+    <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+      <div
+        class="nav-logo"
+        data-page="about"
+        role="button"
+        tabindex="0"
+        aria-label="Home"
+      >
+        <span class="logo-bracket">[</span>RJ<span class="logo-bracket">]</span>
+      </div>
+
+      <div class="nav-right">
+        <!-- Mobile top socials -->
+        <div class="nav-socials" aria-label="Social links">
+          <a
+            href="https://linkedin.com/in/jharajnish"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+          >
+            <ion-icon name="logo-linkedin"></ion-icon>
+          </a>
+          <a
+            href="https://github.com/jha-rajnish"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+          >
+            <ion-icon name="logo-github"></ion-icon>
+          </a>
+          <a
+            href="https://instagram.com/rajnish_diaries"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+          >
+            <ion-icon name="logo-instagram"></ion-icon>
+          </a>
+        </div>
+
+        <!-- Desktop nav links -->
+        <ul class="nav-links" role="list">
+          <li>
+            <button class="nav-btn" data-page="about" aria-label="About page">
+              <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+              <span class="nav-label">About</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-btn" data-page="resume" aria-label="Resume page">
+              <ion-icon
+                name="document-text-outline"
+                aria-hidden="true"
+              ></ion-icon>
+              <span class="nav-label">Resume</span>
+            </button>
+          </li>
+          <li>
+            <button
+              class="nav-btn"
+              data-page="portfolio"
+              aria-label="Portfolio page"
+            >
+              <ion-icon name="briefcase-outline" aria-hidden="true"></ion-icon>
+              <span class="nav-label">Portfolio</span>
+            </button>
+          </li>
+          <li>
+            <button
+              class="nav-btn"
+              data-page="additional"
+              aria-label="Additional page"
+            >
+              <ion-icon name="grid-outline" aria-hidden="true"></ion-icon>
+              <span class="nav-label">Additional</span>
+            </button>
+          </li>
+          <li>
+            <button
+              class="nav-btn"
+              data-page="contact"
+              aria-label="Contact page"
+            >
+              <ion-icon name="paper-plane" aria-hidden="true"></ion-icon>
+              <span class="nav-label">Contact</span>
+            </button>
+          </li>
+        </ul>
+
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle colour theme"
+        >
+          <ion-icon
+            name="sunny-outline"
+            class="sun-icon"
+            aria-hidden="true"
+          ></ion-icon>
+          <ion-icon
+            name="moon-outline"
+            class="moon-icon"
+            aria-hidden="true"
+          ></ion-icon>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ════════════════════════════
+         MAIN CONTENT
+    ═════════════════════════════ -->
+    <main id="main-content">
+      <!-- ── ABOUT ─────────────────────────────── -->
+      <section class="page" id="about" aria-label="About me">
+        <!-- Hero -->
+        <div class="hero">
+          <div class="hero-left">
+            <div class="hero-tag" id="hero-tag" aria-live="polite">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="hero-tag-role"></span>
+              <span class="hero-tag-sep">at</span>
+              <span class="hero-tag-company"></span>
+            </div>
+
+            <h1 class="hero-name">
+              Rajnish <br />
+              <span class="accent">Jha</span>
+            </h1>
+
+            <div class="hero-roles" aria-live="polite">
+              <span class="role-prefix">// </span>
+              <span id="typing-text"></span
+              ><span class="cursor" aria-hidden="true">|</span>
+            </div>
+
+            <p class="hero-bio">
+              Architecting high-throughput data ecosystems that convert raw
+              complexity into strategic clarity. Specialised in cloud-native
+              pipelines, distributed computing, and the engineering of
+              actionable intelligence.
+            </p>
+
+            <div class="hero-cta">
+              <button class="btn-primary" data-page="contact">
+                Get in Touch
+              </button>
+              <button class="btn-ghost" data-page="portfolio">View Work</button>
+            </div>
+
+            <nav class="hero-socials" aria-label="Social profiles">
+              <a
+                href="https://linkedin.com/in/jharajnish"
+                target="_blank"
+                rel="noopener"
+                class="social-pill"
+                aria-label="LinkedIn"
+              >
+                <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
+              </a>
+              <a
+                href="https://github.com/jha-rajnish"
+                target="_blank"
+                rel="noopener"
+                class="social-pill"
+                aria-label="GitHub"
+              >
+                <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+              </a>
+              <a
+                href="https://instagram.com/rajnish_diaries"
+                target="_blank"
+                rel="noopener"
+                class="social-pill"
+                aria-label="Instagram"
+              >
+                <ion-icon name="logo-instagram" aria-hidden="true"></ion-icon>
+              </a>
+            </nav>
+          </div>
+
+          <div class="hero-right">
+            <div class="avatar-ring">
+              <div class="avatar-inner">
+                <img
+                  src="./assets/avatar/rajnish_jha.jpg"
+                  alt="Portrait of Rajnish Jha"
+                />
+              </div>
+              <!-- SVG ring kept for markup compat, visually hidden via CSS -->
+              <svg class="ring-svg" viewBox="0 0 200 200" aria-hidden="true">
+                <circle class="ring-track" cx="100" cy="100" r="90" />
+                <circle class="ring-progress" cx="100" cy="100" r="90" />
+              </svg>
+            </div>
+
+            <div class="hero-stats">
+              <div
+                class="stat-card"
+                data-page="resume"
+                role="button"
+                tabindex="0"
+                aria-label="View resume"
+              >
+                <span class="stat-num" id="exp-stat-num">—</span>
+                <span class="stat-label">YR EXPERIENCE</span>
+              </div>
+              <div
+                class="stat-card"
+                data-page="portfolio"
+                role="button"
+                tabindex="0"
+                aria-label="View portfolio"
+              >
+                <span class="stat-num">—</span>
+                <span class="stat-label">PROJECTS</span>
+              </div>
+              <div
+                class="stat-card"
+                id="certs-stat"
+                role="button"
+                tabindex="0"
+                aria-label="View certifications"
+              >
+                <span class="stat-num">—</span>
+                <span class="stat-label">CERTIFICATES</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- What I Do -->
+        <div class="section-header">
+          <h2 class="section-title">What I Do</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" style="--delay: 0s">
+            <div class="service-icon">
+              <img
+                src="./assets/icon/data_engineering.png"
+                alt=""
+                width="40"
+                aria-hidden="true"
+              />
+            </div>
+            <h3>Data Engineering</h3>
+            <p>
+              Scalable pipelines transforming raw data into structured datasets
+              using ADF &amp; Databricks.
+            </p>
+          </article>
+          <article class="service-card" style="--delay: 0.08s">
+            <div class="service-icon">
+              <img
+                src="./assets/icon/data_analysis.png"
+                alt=""
+                width="40"
+                aria-hidden="true"
+              />
+            </div>
+            <h3>Data Analysis</h3>
+            <p>
+              Deep analytical exploration to uncover actionable insights,
+              trends, and patterns that drive decisions.
+            </p>
+          </article>
+          <article class="service-card" style="--delay: 0.16s">
+            <div class="service-icon">
+              <img
+                src="./assets/icon/dashboard_design.jpg"
+                alt=""
+                width="40"
+                aria-hidden="true"
+              />
+            </div>
+            <h3>Dashboard Design</h3>
+            <p>
+              Interactive Power BI dashboards that clearly communicate KPIs and
+              business performance.
+            </p>
+          </article>
+          <article class="service-card" style="--delay: 0.24s">
+            <div class="service-icon">
+              <img
+                src="./assets/icon/automation_workflow.png"
+                alt=""
+                width="40"
+                aria-hidden="true"
+              />
+            </div>
+            <h3>Automation</h3>
+            <p>
+              PySpark scripts and cloud workflows that eliminate repetitive
+              tasks and accelerate reporting cycles.
+            </p>
+          </article>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="section-header">
+          <h2 class="section-title">Testimonials</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="testimonials-track-wrapper">
+          <div
+            class="testimonials-track"
+            id="testimonialsTrack"
+            role="region"
+            aria-label="Testimonials carousel"
+          >
+            <article class="testimonial-card">
+              <div class="testimonial-quote" aria-hidden="true">"</div>
+              <p>
+                I had the pleasure of managing Rajnish Jha and was consistently impressed
+                by his technical expertise and dedication. Rajnish played a key role in building
+                several business-critical data pipelines from scratch using Python, Linux, and Databricks,
+                helping establish a strong data foundation for our projects.
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="./assets/avatar/joel_badigar.png"
+                  alt="Joel Badigar"
+                />
+                <div>
+                  <strong>Joel Badigar</strong>
+                  <span>Senior Consultant, Hansa Cequity</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-quote" aria-hidden="true">"</div>
+              <p>
+                Rajnish has shown strong potential from the start, bringing both
+                technical skills and a proactive mindset. His expertise in
+                Python and automation has been especially valuable in improving
+                overall efficiency.
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="./assets/avatar/cromwell_mendes.png"
+                  alt="Cromwell Mendes"
+                />
+                <div>
+                  <strong>Cromwell Mendes</strong>
+                  <span>Associate Consultant, Hansa Cequity</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-quote" aria-hidden="true">"</div>
+              <p>
+                Rajnish's passion for technology and his keen interest in
+                staying up-to-date with the latest trends make him a truly
+                tech-savvy individual. His curiosity and enthusiasm for
+                exploring new tools and finding innovative solutions to problems
+                have been inspiring to witness.
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="./assets/avatar/ankur_garg.png"
+                  alt="CA. Ankur Garg"
+                />
+                <div>
+                  <strong>CA. Ankur Garg</strong>
+                  <span>AVP, AU Small Finance Bank</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-quote" aria-hidden="true">"</div>
+              <p>
+                Rajnish's tech knowledge is exemplary — known as "Scientist"
+                within the team due to his love for experimenting with new
+                ideas, softwares and always staying ahead of the curve.
+              </p>
+              <div class="testimonial-author">
+                <img src="./assets/avatar/ajay_jain.png" alt="Ajay Jain" />
+                <div>
+                  <strong>Ajay Jain</strong>
+                  <span>Senior Manager, AU Small Finance Bank</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-quote" aria-hidden="true">"</div>
+              <p>
+                Rajnish has been a student par excellence — a beautiful blend of
+                optimism, confidence and restraint. He has the technical as well
+                as people skills needed to succeed in the 21st century.
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="./assets/avatar/darpan_kungwani.png"
+                  alt="Darpan Kungwani"
+                />
+                <div>
+                  <strong>Darpan Kungwani</strong>
+                  <span>Training Manager, SGVU</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-quote" aria-hidden="true">"</div>
+              <p>
+                Rajnish — a soul who is always available to help with the best
+                of his abilities without any expectations. He shares knowledge
+                unconditionally and sees the positives in everything.
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="./assets/avatar/t_k_jain.png"
+                  alt="Prof. Trilok Kumar Jain"
+                />
+                <div>
+                  <strong>Prof. Trilok Kumar Jain</strong>
+                  <span>Dean, ISBM-SGVU</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div
+            class="testimonials-nav"
+            role="group"
+            aria-label="Testimonial navigation"
+          >
+            <button
+              id="prevTestimonial"
+              class="t-nav-btn"
+              aria-label="Previous testimonial"
+            >
+              ←
+            </button>
+            <div
+              class="t-dots"
+              id="tDots"
+              role="list"
+              aria-label="Testimonial indicators"
+            ></div>
+            <button
+              id="nextTestimonial"
+              class="t-nav-btn"
+              aria-label="Next testimonial"
+            >
+              →
+            </button>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="section-header">
+          <h2 class="section-title">Certifications</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="certs-scroll" role="region" aria-label="Certifications">
+          <div class="certs-inner">
+            <a
+              href="https://credentials.databricks.com/5c9e2e8c-a373-4d12-aa6b-3b16965301fc#acc.do4np2WX"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Databricks_Certified_Data_Engineer_Associate_176292395_20260306.png"
+                alt="Data Engineer Associate — Databricks"
+              />
+              <span>Data Engineer Associate — Databricks</span>
+            </a>
+            <a
+              href="https://www.skills.google/public_profiles/bb43a324-18d4-44bd-b1a2-58886e26f902/badges/22911093"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Introduction_to_Data_Engineering_on_Google_Cloud_22911093_20260310.png"
+                alt="Intro to Data Engineering — GCP"
+              />
+              <span>Intro to Data Engineering — GCP</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/bf7acb31-cf30-4b3d-9485-6f23137f2290#acc.RypgsvtD"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Azure_Databricts_Platform_Architect_169787586_20251219.png"
+                alt="Azure Databricks Platform Architect"
+              />
+              <span>Azure Databricks Platform Architect</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/56637848-5aa4-463f-add6-787cc25fdf00#acc.wTSIqXDJ"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Get_Started_with_Databricks_for_Data_Engineering_169793411_20251219.png"
+                alt="Databricks for Data Engineering"
+              />
+              <span>Databricks for Data Engineering</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/2d5fdaaa-678c-4b85-a8d0-620741987d28#acc.4OZ2HUcv"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Data_Ingestion_with_Lakeflow_Connect_171073206_20260107.png"
+                alt="Data Ingestion with Lakeflow"
+              />
+              <span>Data Ingestion with Lakeflow</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/58906999-8653-48ef-8d61-9c802b54deca#acc.RUaFAYLT"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Build_Data_Pipelines_with_Lakeflow_Spark_Declarative_Pipelines_171464549_20260112.png"
+                alt="Build Data Pipeline with Lakeflow"
+              />
+              <span>Build Data Pipeline with Lakeflow</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/64e7e257-04ea-4633-8498-acb71868e290#acc.a2MjeQiC"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/SQL_Analytics_on_Databricks_170885745_20260105.png"
+                alt="SQL Analytics on Databricks"
+              />
+              <span>SQL Analytics on Databricks</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/f52abb69-c555-4b6c-ae4e-ccd97ae1f080#acc.uIHFLdYv"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/AI-BI_for_Data_Analysts_175937768_20260303.png"
+                alt="AI-BI for Data Analysts"
+              />
+              <span>AI-BI for Data Analysts</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/d2cdcaee-b0a1-4806-beea-761016481db8#acc.B9YdCr8e"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Get_Started_with_SQL_Analytics_and_BI_on_Databricks_170864465_20260105.png"
+                alt="SQL Analytics and BI on Databricks"
+              />
+              <span>SQL Analytics and BI on Databricks</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/d1272234-c166-42eb-ae20-26c65dd37183#acc.xcyMZRN7"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Databricks_Fundamentals_164378552_20251028.png"
+                alt="Databricks Fundamentals"
+              />
+              <span>Databricks Fundamentals</span>
+            </a>
+            <a
+              href="https://credentials.databricks.com/326cec5f-1158-4795-ada3-40015f3adce2#acc.CtBfIR1d"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/AI_Agent_Fundamentals_166119012_20251110.png"
+                alt="AI Agent Fundamentals"
+              />
+              <span>AI Agent Fundamentals</span>
+            </a>
+            <a
+              href="https://coursera.org/verify/N7V2YXS2Q8TW"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Foundations_Data_Data_Everywhere_N7V2YXS2Q8TW_20210808.jpg"
+                alt="Foundations: Data, Data Everywhere"
+              />
+              <span>Foundations: Data, Data Everywhere</span>
+            </a>
+            <a
+              href="https://coursera.org/verify/TQYLZTZBZUQT"
+              target="_blank"
+              rel="noopener"
+              class="cert-item"
+            >
+              <img
+                src="./assets/certificates/Foundations_of_Project_Management_TQYLZTZBZUQT_20210806.jpg"
+                alt="Foundations of Project Management"
+              />
+              <span>Foundations of Project Management</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── RESUME ─────────────────────────────── -->
+      <section class="page" id="resume" aria-label="Resume">
+        <div class="page-header">
+          <h2>Resume</h2>
+          <p>Experience, education &amp; skills</p>
+        </div>
+
+        <!-- Experience -->
+        <div class="resume-section-title">
+          <span class="rs-icon"
+            ><ion-icon name="briefcase-outline" aria-hidden="true"></ion-icon
+          ></span>
+          Experience
+        </div>
+
+        <div class="timeline full-width-experience">
+          <!-- Hansa Cequity -->
+          <div class="tl-item">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-content">
+              <div class="tl-header">
+                <div>  
+                  <h3>Fractal Analytics</h3>
+                  <span class="tl-role">Data Engineer</span>
+                </div>
+                <div class="tl-meta">
+                  <span class="tl-date">—</span>
+                  <span class="tl-type">—</span>
+                  <span class="tl-loc">—</span>
+                </div>
+              </div>
+              <ul class="tl-points">
+                <li>
+                  Designing, developing, and maintaining scalable data infrastructure
+                  and systems to support business operations and analytics.
+                </li>
+                <li>
+                  Developing and maintaining robust ETL/ELT data pipelines for
+                  data ingestion, transformation, and processing from multiple sources.
+                </li>
+                <li>
+                  Designing and implementing efficient data models and database
+                  schemas aligned with business objectives and reporting requirements.
+                </li>
+                <li>
+                  Managing and optimizing distributed systems, data warehouses, and storage
+                  solutions to improve scalability, performance, and cost efficiency.
+                </li>
+                <li>
+                  Establishing and promoting data engineering best practices, coding standards,
+                  and governance frameworks across the organization.
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span>Databricks</span><span>PySpark</span><span>ADF</span>
+                <span>ADLS</span><span>Azure DevOps</span
+                ><span>Azure Cloud</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hansa Cequity -->
+          <div class="tl-item">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-content">
+              <div class="tl-header">
+                <div>
+                  <h3>Hansa Cequity</h3>
+                  <span class="tl-role">Associate Data Engineer</span>
+                </div>
+                <div class="tl-meta">
+                  <span class="tl-date">—</span>
+                  <span class="tl-type">—</span>
+                  <span class="tl-loc">—</span>
+                </div>
+              </div>
+              <ul class="tl-points">
+                <li>
+                  Developed scalable data pipelines using PySpark and SparkSQL
+                  to process and transform large-scale datasets, optimising
+                  performance and reducing data latency.
+                </li>
+                <li>
+                  Designed and implemented end-to-end data workflows across
+                  Azure Databricks, Azure Data Factory, and Azure Data Lake
+                  Storage, enabling efficient data cleaning and transformation
+                  from multiple sources.
+                </li>
+                <li>
+                  Automated data transformation using SQL, PySpark, and
+                  Azure-native tools — streamlining the preparation of clean,
+                  reliable, analysis-ready data for downstream dashboards and
+                  reports.
+                </li>
+                <li>
+                  Wrote Spark scripts using Python and SparkSQL in Databricks
+                  for data extraction and aggregation from multiple file
+                  formats, uncovering insights into customer usage patterns.
+                </li>
+                <li>
+                  Built Azure Data Factory pipeline orchestration to automate
+                  ETL processes and construct pipelines for extraction and
+                  transformation of complex, semi-structured data.
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span>Databricks</span><span>PySpark</span><span>ADF</span>
+                <span>ADLS</span><span>Azure DevOps</span
+                ><span>Azure Cloud</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- AU Small Finance Bank -->
+          <div class="tl-item">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-content">
+              <div class="tl-header">
+                <div>
+                  <h3>AU Small Finance Bank</h3>
+                  <span class="tl-role">Data Analyst Intern</span>
+                </div>
+                <div class="tl-meta">
+                  <span class="tl-date">—</span>
+                  <span class="tl-type">—</span>
+                  <span class="tl-loc">—</span>
+                </div>
+              </div>
+              <ul class="tl-points">
+                <li>
+                  Utilised PySpark and SparkSQL to clean, transform, and manage
+                  large-scale datasets, ensuring high data accuracy and
+                  readiness.
+                </li>
+                <li>
+                  Designed interactive dashboards using Power BI and Excel Pivot
+                  Charts to deliver key business insights and performance
+                  metrics.
+                </li>
+                <li>
+                  Collaborated with the data engineering team to transform
+                  workflows using ADF, ADLS, and Databricks, reducing manual
+                  processing overhead.
+                </li>
+                <li>
+                  Developed automated reporting solutions in Power BI, enhancing
+                  operational efficiency and enabling faster decision-making.
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span>Databricks</span><span>PowerBI</span><span>ADLS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education + Languages -->
+        <div class="resume-grid">
+          <div class="resume-col">
+            <div class="resume-section-title">
+              <span class="rs-icon"
+                ><ion-icon name="school-outline" aria-hidden="true"></ion-icon
+              ></span>
+              Education
+            </div>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-dot" aria-hidden="true"></div>
+                <div class="tl-content">
+                  <div class="tl-header">
+                    <div>
+                      <span class="tl-role">MBA — Business Administration</span>
+                    </div>
+                    <div class="tl-meta">
+                      <span class="tl-date">2022 — 2024</span>
+                    </div>
+                  </div>
+                  <p
+                    style="
+                      color: var(--muted);
+                      font-size: 0.83rem;
+                      margin-top: 0.45rem;
+                    "
+                  >
+                    International School of Business Management
+                  </p>
+                  <div class="tl-tags">
+                    <span>🏆 Best Student of the Year</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-col">
+            <div class="resume-section-title">
+              <span class="rs-icon"
+                ><ion-icon name="text" aria-hidden="true"></ion-icon
+              ></span>
+              Languages
+            </div>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-dot" aria-hidden="true"></div>
+                <div class="lang-cards">
+                  <div class="lang-card">
+                    <span>English</span>
+                    <div class="lang-bar">
+                      <div class="lang-fill" style="--w: 85%"></div>
+                    </div>
+                    <span class="lang-pct">85%</span>
+                  </div>
+                  <div class="lang-card">
+                    <span>Hindi</span>
+                    <div class="lang-bar">
+                      <div class="lang-fill" style="--w: 95%"></div>
+                    </div>
+                    <span class="lang-pct">95%</span>
+                  </div>
+                  <div class="lang-card">
+                    <span>Maithili</span>
+                    <div class="lang-bar">
+                      <div class="lang-fill" style="--w: 100%"></div>
+                    </div>
+                    <span class="lang-pct">Native</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="section-header" style="margin-top: 2rem">
+          <h2 class="section-title">Skills</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skills-col">
+            <h4 class="skills-col-title">
+              <ion-icon name="list-outline" aria-hidden="true"></ion-icon> Core
+              Domain
+            </h4>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>Advanced SQL &amp; Query Performance Tuning</span
+                  ><span>98%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 98%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>Distributed Computing: PySpark &amp; SparkSQL</span
+                  ><span>98%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 98%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>End-to-End ETL/ELT Architectures</span><span>96%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 96%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>Azure Data Ecosystem (ADF, ADLS, Databricks)</span
+                  ><span>98%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 98%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>DataOps: Azure DevOps &amp; GitHub</span
+                  ><span>95%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 95%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-col">
+            <h4 class="skills-col-title">
+              <ion-icon name="list-outline" aria-hidden="true"></ion-icon> Cross
+              Domain
+            </h4>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>Analytical Reasoning &amp; Logical Modelling</span
+                  ><span>95%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>Strategic KPI &amp; Value-Metric Architecting</span
+                  ><span>95%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>Cross-Functional Stakeholder Engagement</span
+                  ><span>90%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>Technical Storytelling &amp; Executive Synthesis</span
+                  ><span>90%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="sb-label">
+                  <span>Consultative Client Management</span><span>90%</span>
+                </div>
+                <div class="sb-track">
+                  <div class="sb-fill" style="--w: 90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── PORTFOLIO ───────────────────────────── -->
+      <section class="page" id="portfolio" aria-label="Portfolio">
+        <div class="page-header">
+          <h2>Portfolio</h2>
+          <p>Scalable pipelines and data stories</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-pill active" data-filter="all">All</button>
+          <button class="filter-pill" data-filter="data engineering">
+            Data Engineering
+          </button>
+          <button class="filter-pill" data-filter="data analysis">
+            Data Analysis
+          </button>
+        </div>
+
+        <div class="projects-masonry" id="projectsGrid">
+          <a
+            href="https://jha-rajnish.github.io/sfcc_data_databricks_pipeline_workflow/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data engineering"
+          >
+            <img
+              src="./assets/portfolio/SFCC_Data_Engineering_Databricks_Pipeline.jpg"
+              alt="SFCC Data Engineering Pipeline"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Engineering</span>
+              <h3>SFCC Data Engineering Pipeline</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/ga4_event_processing_pipeline_databricks_workflow/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data engineering"
+          >
+            <img
+              src="./assets/portfolio/GA4_Event_Processing_Pipeline_Databricks_Workflow.jpg"
+              alt="GA4 Event Processing Pipeline"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Engineering</span>
+              <h3>GA4 Event Processing Pipeline</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/mutual_fund_dashboard/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/Mutual_Fund_Dashboard.png"
+              alt="Mutual Fund Dashboard"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>Mutual Fund Dashboard</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/atm_transaction_analysis/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/ATM_Transaction_Analysis.png"
+              alt="ATM Transaction Analysis"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>ATM Transaction Analysis</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/web_form_data_ingestion_and_analytics_pipeline/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data engineering"
+          >
+            <img
+              src="./assets/portfolio/Web_Form_Data_Ingestion_and_Analytics_Pipeline.jpg"
+              alt="Form Data Ingestion Pipeline"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Engineering</span>
+              <h3>Form Data Ingestion Pipeline</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/employee_attrition_analysis/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/Employee_Attrition_Analysis.png"
+              alt="Employee Attrition Analysis"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>Employee Attrition Analysis</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/flight_cancellation_analysis/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/Flight_Cancellation_Analysis.png"
+              alt="Flight Cancellation Analysis"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>Flight Cancellation Analysis</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/retail_store_sales_analysis/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/Retail_Store_Sales_Analysis.png"
+              alt="Retail Store Sales Analysis"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>Retail Store Sales Analysis</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/financial_analysis/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/Financial_Analysis.png"
+              alt="Financial Analysis"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>Financial Analysis</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/sales_data_analysis/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/Sales_Data_Analysis.png"
+              alt="Sales Data Analysis"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>Sales Data Analysis</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/credit_card_analysis/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/Credit_Card_Analysis.png"
+              alt="Credit Card Analysis"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>Credit Card Analysis</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/e-commerce_sales_analysis/"
+            target="_blank"
+            rel="noopener"
+            class="project-tile"
+            data-category="data analysis"
+          >
+            <img
+              src="./assets/portfolio/E-Commerce_Sales_Analysis.png"
+              alt="E-Commerce Sales Analysis"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span class="project-tag">Data Analysis</span>
+              <h3>E-Commerce Sales Analysis</h3>
+              <span class="project-link">View Project →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ── ADDITIONAL ──────────────────────────── -->
+      <section class="page" id="additional" aria-label="Additional">
+        <div class="page-header">
+          <h2>Additional</h2>
+          <p>Awards, recognitions &amp; volunteer work</p>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">Awards &amp; Recognitions</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="awards-grid">
+          <a
+            href="https://jha-rajnish.github.io/2025-q1-ace-award/"
+            target="_blank"
+            rel="noopener"
+            class="award-card"
+          >
+            <div class="award-icon" aria-hidden="true">🏆</div>
+            <div class="award-body">
+              <h3>The ACE Award</h3>
+              <p>Hansa Customer Equity Pvt Ltd</p>
+              <time datetime="2025-08-14">Aug 14, 2025</time>
+            </div>
+            <span class="award-arrow" aria-hidden="true">→</span>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/2025-q1-pat-on-the-back/"
+            target="_blank"
+            rel="noopener"
+            class="award-card"
+          >
+            <div class="award-icon" aria-hidden="true">👏</div>
+            <div class="award-body">
+              <h3>Pat On The Back Award</h3>
+              <p>Hansa Customer Equity Pvt Ltd</p>
+              <time datetime="2025-08-14">Aug 14, 2025</time>
+            </div>
+            <span class="award-arrow" aria-hidden="true">→</span>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/best_student_of_the_year/"
+            target="_blank"
+            rel="noopener"
+            class="award-card"
+          >
+            <div class="award-icon" aria-hidden="true">⭐</div>
+            <div class="award-body">
+              <h3>Best Student of the Year</h3>
+              <p>ISBM — SGVU</p>
+              <time datetime="2024-05-14">May 14, 2024</time>
+            </div>
+            <span class="award-arrow" aria-hidden="true">→</span>
+          </a>
+          <a
+            href="https://jha-rajnish.github.io/student_recommendation_letter/"
+            target="_blank"
+            rel="noopener"
+            class="award-card"
+          >
+            <div class="award-icon" aria-hidden="true">📜</div>
+            <div class="award-body">
+              <h3>Student Recommendation Letter</h3>
+              <p>ISBM — SGVU</p>
+              <time datetime="2023-09-13">Sep 13, 2023</time>
+            </div>
+            <span class="award-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="section-header" style="margin-top: 3rem">
+          <h2 class="section-title">Volunteer Experience</h2>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="volunteer-list">
+          <div class="vol-item">
+            <div class="vol-dot" aria-hidden="true"></div>
+            <div>
+              <h4>Placement Co-Ordinator</h4>
+              <p>International School of Business Management</p>
+              <span>Jun '23 — May '24</span>
+            </div>
+          </div>
+          <div class="vol-item">
+            <div class="vol-dot" aria-hidden="true"></div>
+            <div>
+              <h4>Class Representative (CR)</h4>
+              <p>International School of Business Management</p>
+              <span>Sep '22 — May '24</span>
+            </div>
+          </div>
+          <div class="vol-item">
+            <div class="vol-dot" aria-hidden="true"></div>
+            <div>
+              <h4>Head Co-Ordinator</h4>
+              <p>Sunstone Education Technology Pvt. Ltd.</p>
+              <span>Sep '22 — May '24</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── CONTACT ─────────────────────────────── -->
+      <section class="page" id="contact" aria-label="Contact">
+        <div class="page-header">
+          <h2>Contact</h2>
+          <p>Let's build something extraordinary</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-col">
+            <div class="contact-detail">
+              <span class="cd-icon"
+                ><ion-icon name="mail-outline" aria-hidden="true"></ion-icon
+              ></span>
+              <div>
+                <label>Personal Email</label>
+                <a href="mailto:jharajnish@outlook.in">jharajnish@outlook.in</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="cd-icon"
+                ><ion-icon name="mail-outline" aria-hidden="true"></ion-icon
+              ></span>
+              <div>
+                <label>Work Email</label>
+                <span class="contact-detail-email"></span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="cd-icon"
+                ><ion-icon
+                  name="briefcase-outline"
+                  aria-hidden="true"
+                ></ion-icon
+              ></span>
+              <div>
+                <label>Company</label>
+                <span class="contact-detail-company"></span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="cd-icon"
+                ><ion-icon name="location-outline" aria-hidden="true"></ion-icon
+              ></span>
+              <div>
+                <label>Location</label>
+                <span class="contact-detail-location"></span>
+              </div>
+            </div>
+
+            <nav class="contact-socials" aria-label="Social profiles">
+              <a
+                href="https://linkedin.com/in/jharajnish"
+                target="_blank"
+                rel="noopener"
+                class="cs-btn"
+                aria-label="LinkedIn"
+              >
+                <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
+              </a>
+              <a
+                href="https://github.com/jha-rajnish"
+                target="_blank"
+                rel="noopener"
+                class="cs-btn"
+                aria-label="GitHub"
+              >
+                <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+              </a>
+              <a
+                href="https://instagram.com/rajnish_diaries"
+                target="_blank"
+                rel="noopener"
+                class="cs-btn"
+                aria-label="Instagram"
+              >
+                <ion-icon name="logo-instagram" aria-hidden="true"></ion-icon>
+              </a>
+            </nav>
+          </div>
+
+          <div class="contact-form-col">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-name">Full Name</label>
+                  <input
+                    id="input-name"
+                    type="text"
+                    name="name"
+                    placeholder="Your full name"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="input-email">Email</label>
+                  <input
+                    id="input-email"
+                    type="email"
+                    name="email"
+                    placeholder="Your email address"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="input-message">Message</label>
+                <textarea
+                  id="input-message"
+                  name="message"
+                  placeholder="Write your message here…"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-submit" id="submitBtn">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+              <div
+                class="form-response"
+                id="formResponse"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-text">—</p>
+    </footer>
+
+    <!-- ── MOBILE BOTTOM NAV ───────────────────── -->
+    <nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+      <button class="bottom-nav-btn" data-page="about" aria-label="About">
+        <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+      </button>
+      <button class="bottom-nav-btn" data-page="resume" aria-label="Resume">
+        <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+      </button>
+      <button
+        class="bottom-nav-btn"
+        data-page="portfolio"
+        aria-label="Portfolio"
+      >
+        <ion-icon name="briefcase-outline" aria-hidden="true"></ion-icon>
+      </button>
+      <button
+        class="bottom-nav-btn"
+        data-page="additional"
+        aria-label="Additional"
+      >
+        <ion-icon name="grid-outline" aria-hidden="true"></ion-icon>
+      </button>
+      <button class="bottom-nav-btn" data-page="contact" aria-label="Contact">
+        <ion-icon name="paper-plane" aria-hidden="true"></ion-icon>
+      </button>
+    </nav>
+
+    <script src="./js/script.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
