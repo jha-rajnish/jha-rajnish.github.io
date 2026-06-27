@@ -10,7 +10,7 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 /* ─── WORK EXPERIENCE DATA ───────────────────── */
 const EXPERIENCE = [
   {
-    company: 'Fractal',
+    company: 'Fractal Analytics',
     role: 'Data Engineer',
     email: 'rajnish.jha@fractal.ai',
     startDate: '2026-06-17',
@@ -485,7 +485,7 @@ function animateSkillBars() {
 /* ─── CONTACT FORM ───────────────────────────── */
 (function initContactForm() {
   const SCRIPT_URL =
-    'https://script.google.com/macros/s/AKfycbzZ4vyi2uqv7CGNjGYeeWUOhjLtNBiahRPyjEEAoFHOvpt_nfqzRWmPa1xFt0URtKZ2/exec';
+    'https://script.google.com/macros/s/AKfycbxWwWHNpVVIaDHKPmU_UPYz5m48DXgbVLJUc6uG8p-PuAKhhknPuG66Ly1JCBrkwR0p/exec';
 
   const form = document.getElementById('contactForm');
   const btn = document.getElementById('submitBtn');

@@ -300,21 +300,20 @@ input {
   font-size: 1.1rem;
   transition: all var(--transition);
 }
-
-.sun-icon {
+.moon-icon {
   opacity: 1;
   transform: translateY(0) rotate(0deg);
 }
-.moon-icon {
+.sun-icon {
   opacity: 0;
   transform: translateY(16px) rotate(-55deg);
 }
 
-html[data-theme='light'] .sun-icon {
+html[data-theme='light'] .moon-icon {
   opacity: 0;
   transform: translateY(-16px) rotate(55deg);
 }
-html[data-theme='light'] .moon-icon {
+html[data-theme='light'] .sun-icon {
   opacity: 1;
   transform: translateY(0) rotate(0deg);
 }
@@ -595,7 +594,7 @@ html[data-theme='light'] .btn-primary:hover {
 
 .social-pill {
   font-family: var(--ff-mono);
-  font-size: 0.66rem;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   color: var(--muted);
@@ -1426,13 +1425,10 @@ html[data-theme='light'] .btn-primary:hover {
   transition: all var(--transition);
   cursor: pointer;
   opacity: 1;
-  pointer-events: auto;
 }
 
 .project-tile.hidden {
-  opacity: 0;
-  pointer-events: none;
-  position: absolute;
+  display: none;
 }
 
 .project-tile:hover {
@@ -2263,7 +2259,8 @@ html[data-theme='light'] .btn-primary:hover {
     margin-left: 0.45rem;
   }
   html[data-theme='light'] .stat-label {
-    border-left-color: rgba(0, 168, 150, 0.26);
+    border-left-color: rgb(110, 110, 150);
+    color: rgb(80, 80, 120);
   }
   .hero-name {
     font-size: clamp(2.3rem, 11vw, 3rem);
