@@ -30,6 +30,7 @@ const EXPERIENCE = [
   {
     company: 'AU Small Finance Bank',
     role: 'Data Analyst Intern',
+    email: '987609@aubank.in',
     startDate: '2023-03-27',
     endDate: '2023-06-27',
     type: 'Internship • On-site',
@@ -485,7 +486,7 @@ function animateSkillBars() {
 /* ─── CONTACT FORM ───────────────────────────── */
 (function initContactForm() {
   const SCRIPT_URL =
-    'https://script.google.com/macros/s/AKfycbxWwWHNpVVIaDHKPmU_UPYz5m48DXgbVLJUc6uG8p-PuAKhhknPuG66Ly1JCBrkwR0p/exec';
+    'https://script.google.com/macros/s/AKfycbxYwZN4soR-jEZ-LtsC1z87UQZ0mAyYeh4NXd0d2imbru-RJGThmnXyTZgDqt5ST3e2TQ/exec';
 
   const form = document.getElementById('contactForm');
   const btn = document.getElementById('submitBtn');
