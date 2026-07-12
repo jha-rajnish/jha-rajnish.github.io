@@ -300,20 +300,19 @@ input {
   font-size: 1.1rem;
   transition: all var(--transition);
 }
-.moon-icon {
+.sun-icon {
   opacity: 1;
   transform: translateY(0) rotate(0deg);
 }
-.sun-icon {
+.moon-icon {
   opacity: 0;
   transform: translateY(16px) rotate(-55deg);
 }
-
-html[data-theme='light'] .moon-icon {
+html[data-theme='light'] .sun-icon {
   opacity: 0;
   transform: translateY(-16px) rotate(55deg);
 }
-html[data-theme='light'] .sun-icon {
+html[data-theme='light'] .moon-icon {
   opacity: 1;
   transform: translateY(0) rotate(0deg);
 }
